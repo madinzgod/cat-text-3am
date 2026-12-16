@@ -3,8 +3,8 @@ import os
 # The funniest one-line text from your cat at 3 A.M.:
 # a tiny emergency report, ranked by cat priorities.
 text = (
-    "wake up. i screamed at the hallway, sat on your face, "
-    "and can see my bowl's bottom in one corner. guess the emergency."
+    "emergency: hallway ghost, your face sat on, bowl bottom "
+    "visible in one corner. i have ranked them. breakfast first."
 )
 
 assert 1 <= len(text) <= 120, len(text)
